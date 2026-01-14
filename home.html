@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Community Problem Sharing Platform</h1>
+  </header>
+
+  <main>
+    <h2 id="welcome"></h2>
+
+    <section>
+      <h3>Report a Problem</h3>
+      <select id="category">
+        <option value="electricity">Electricity ⚡</option>
+        <option value="water">Water 💧</option>
+      </select>
+      <textarea id="problem" placeholder="Describe your issue..."></textarea>
+      <button onclick="addProblem()">Submit</button>
+    </section>
+
+    <section>
+      <h3>Community Issues</h3>
+      <div id="problemsList"></div>
+    </section>
+
+    <button class="logout" onclick="logout()">Logout</button>
+  </main>
+
+  <footer>© 2025 Community Platform</footer>
+
+  <script type="module" src="home.js"></script>
+</body>
+</html>
